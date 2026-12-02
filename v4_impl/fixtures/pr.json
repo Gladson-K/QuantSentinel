@@ -1,0 +1,6 @@
+{
+  "number": 7,
+  "title": "Switch orders storage",
+  "diff": "+ We decided to use MongoDB for the orders service database.\n+ rate_limit = 300\n",
+  "changed_files": ["service.py", "config.ini"]
+}
