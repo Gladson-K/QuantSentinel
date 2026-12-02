@@ -1,0 +1,7 @@
+services:
+  test:
+    build: .
+    command: python -m unittest discover -s /app -t /app -p "test_*.py" -v
+  web:
+    build: .
+    command: python -m v8_impl.api --serve --port 8080

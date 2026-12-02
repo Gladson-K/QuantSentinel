@@ -1,0 +1,13 @@
+- id: forbid-mongodb
+  decision_ref: d1
+  path: "*.py"
+  regex: "mongodb"
+  assert: absent
+  severity: block
+- id: keep-rate-limit
+  decision_ref: d2
+  path: "config.ini"
+  key: rate_limit
+  regex: "100"
+  assert: equals
+  severity: warn
