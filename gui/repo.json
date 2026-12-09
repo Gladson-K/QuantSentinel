@@ -1,0 +1,23 @@
+{
+  "name": "DecisionGraph / QuantSentinel",
+  "slug": "QuantSentinel",
+  "repo": "https://github.com/Gladson-K/QuantSentinel",
+  "tagline": "Decision-graph conflict and staleness workspace",
+  "description": "Detects conflicts, supersession, dependencies and staleness across decisions.",
+  "version": "1.0.0",
+  "stack": [
+    "Python",
+    "Docker",
+    "Web"
+  ],
+  "safety": null,
+  "checks": [
+    "docker compose config",
+    "pytest -q"
+  ],
+  "links": {
+    "Repository": "https://github.com/Gladson-K/QuantSentinel",
+    "README": "https://github.com/Gladson-K/QuantSentinel#readme"
+  },
+  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+}
