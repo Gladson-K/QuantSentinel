@@ -19,5 +19,14 @@
     "Repository": "https://github.com/Gladson-K/QuantSentinel",
     "README": "https://github.com/Gladson-K/QuantSentinel#readme"
   },
-  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+  "footer": "Read-only local console · synthetic/demo data only",
+  "domain": "Engineering Systems",
+  "accent": "#9bc7ff",
+  "use_cases": [
+    "Track engineering/product decisions and their downstream impact.",
+    "Prevent decision amnesia in fast-moving teams.",
+    "Audit decision quality and staleness before major releases."
+  ],
+  "quick_start": "docker compose run --rm test && docker compose run --rm web",
+  "models": []
 }
